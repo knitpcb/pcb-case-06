@@ -1,0 +1,111 @@
+{
+  "case": 6,
+  "board": "TIDA-010004",
+  "placements": 96,
+  "fixed_count": 9,
+  "fixed": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "J9"
+  ],
+  "seconds": 136.8,
+  "manual_top": 96,
+  "knit_top": 79,
+  "manual_bottom": [],
+  "knit_bottom": [
+    "C1",
+    "C10",
+    "C5",
+    "C9",
+    "D1",
+    "D5",
+    "R1",
+    "R12",
+    "R18",
+    "R25",
+    "R29",
+    "R3",
+    "R5",
+    "R7",
+    "R9",
+    "U1",
+    "U4"
+  ],
+  "changed_face": [
+    "C1",
+    "C10",
+    "C5",
+    "C9",
+    "D1",
+    "D5",
+    "R1",
+    "R12",
+    "R18",
+    "R25",
+    "R29",
+    "R3",
+    "R5",
+    "R7",
+    "R9",
+    "U1",
+    "U4"
+  ],
+  "origin_shift_y": 0.01321,
+  "excluded_two_pad_nets": [
+    "IN3_LOAD2",
+    "IN4_LOAD3",
+    "NetC5_1",
+    "NetD1_1",
+    "NetD5_1",
+    "NetJ5_1",
+    "NetJ6_1",
+    "NetR3_1",
+    "NetR7_2",
+    "nSLEEP2"
+  ],
+  "groups": [
+    {
+      "what": "all eligible nets",
+      "pairs": 24,
+      "nearer": 11,
+      "farther": 13,
+      "human": 156.8235035976118,
+      "knit": 165.9776986754921,
+      "delta": 9.154195077880303,
+      "change_pct": 5.837259637668057
+    },
+    {
+      "what": "OUT1-4_STEP",
+      "pairs": 4,
+      "nearer": 0,
+      "farther": 4,
+      "human": 14.95780977254056,
+      "knit": 44.51584022208794,
+      "delta": 29.558030449547378,
+      "change_pct": 197.60934855455776
+    },
+    {
+      "what": "R40 + R41",
+      "pairs": 2,
+      "nearer": 2,
+      "farther": 0,
+      "human": 21.146340017277474,
+      "knit": 4.1218038899180165,
+      "delta": -17.024536127359458,
+      "change_pct": -80.50819249784915
+    }
+  ],
+  "span": {
+    "nets": 66,
+    "human": 1083.3264,
+    "knit": 1171.7504999999999,
+    "delta": 88.42409999999995,
+    "change_pct": 8.162276853956474
+  }
+}
